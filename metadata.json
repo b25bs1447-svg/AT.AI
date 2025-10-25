@@ -1,0 +1,7 @@
+{
+  "name": " AT.AI – The Next Evolution of Conversational Intelligence",
+  "description": "An advanced artificial intelligence ecosystem designed to redefine the boundaries of human–AI interaction. Merging conversation, cognition, creation, and connection, AT.AI delivers a seamless, intelligent, and emotionally adaptive experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

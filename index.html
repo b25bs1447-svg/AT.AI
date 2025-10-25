@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AT.AI Conversational Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'gray-900': '#121212',
+              'gray-800': '#1e1e1e',
+              'gray-700': '#2d2d2d',
+              'gray-600': '#4a4a4a',
+            },
+            keyframes: {
+              nod: {
+                '0%, 100%': { transform: 'translateY(0) rotate(0)' },
+                '50%': { transform: 'translateY(2px) rotate(3deg)' },
+              },
+              shake: {
+                '0%, 100%': { transform: 'translateX(0) rotate(0)' },
+                '25%': { transform: 'translateX(-5px) rotate(-3deg)' },
+                '75%': { transform: 'translateX(5px) rotate(3deg)' },
+              },
+              thinking: {
+                '0%, 100%': { transform: 'translateY(0) rotate(-2deg)' },
+                '50%': { transform: 'translateY(-2px) rotate(2deg)' },
+              },
+            },
+            animation: {
+              nod: 'nod 1.5s ease-in-out',
+              shake: 'shake 1s ease-in-out',
+              thinking: 'thinking 2.5s ease-in-out infinite alternate',
+            },
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+    "react-syntax-highlighter/": "https://aistudiocdn.com/react-syntax-highlighter@^16.0.0/",
+    "react-syntax-highlighter": "https://aistudiocdn.com/react-syntax-highlighter@^16.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-100 dark:bg-gray-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
